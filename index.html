@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Favicon and Apple Touch Icon -->
+    <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="favicon_io/favicon-16x16.png"
+    />
+    <link rel="manifest" href="favicon_io/site.webmanifest" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <title>Debatra | Portfolio</title>
+  </head>
+
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+      <div class="loading-content">
+        <div class="typing-container">
+          <span class="typing-text" id="typing-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <div class="loading-bar">
+          <div class="loading-progress"></div>
+        </div>
+      </div>
+    </div>
+
+    <header>
+      <nav>
+        <ul id="nav-links-container">
+          <li class="nav-link"><a href="#home">Home</a></li>
+          <li class="nav-link"><a href="#about">About</a></li>
+          <li class="nav-link"><a href="#projects">Projects</a></li>
+          <li class="nav-link"><a href="#contact">Contact</a></li>
+        </ul>
+        <div id="menu-icon-container">
+          <i id="menu-icon" class="ri-menu-line"></i>
+          <i id="close-icon" class="ri-close-large-fill"></i>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <div id="vanta-globe"></div>
+        <div id="main-container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">
+                <span class="title-line">Hi, I'm</span>
+                <span class="title-line highlight">Debatra Das</span>
+              </h1>
+              <p class="hero-subtitle">Full Stack Web Developer</p>
+              <p class="hero-description">
+                Crafting digital experiences with passion and precision.
+                Building the web, one pixel at a time.
+              </p>
+              <div class="hero-buttons">
+                <button class="btn-primary" data-text="View My Work">
+                  <span>View My Work</span>
+                </button>
+                <button class="btn-secondary" data-text="Get In Touch">
+                  <span>Get In Touch</span>
+                </button>
+                <button class="btn-resume" data-text="Download Resume">
+                  <i class="ri-download-line"></i>
+                  <span>Download Resume</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div id="about-container">
+          <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="about-content">
+            <div class="about-text">
+              <p class="about-description">
+                I'm a passionate Full Stack Web Developer with expertise in
+                modern web technologies. I love creating interactive and
+                engaging user experiences that make a difference.
+              </p>
+              <div class="skills-grid">
+                <div class="skill-item" data-skill="Frontend">
+                  <div class="skill-icon">🎨</div>
+                  <h3>Frontend</h3>
+                  <p>React, Vue, HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="skill-item" data-skill="Backend">
+                  <div class="skill-icon">⚙️</div>
+                  <h3>Backend</h3>
+                  <p>Node.js, Python, Express, MongoDB</p>
+                </div>
+                <div class="skill-item" data-skill="Design">
+                  <div class="skill-icon">🎯</div>
+                  <h3>Design</h3>
+                  <p>UI/UX, Figma, Adobe Creative Suite</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-visual">
+              <div class="profile-card">
+                <div class="profile-image">
+                  <div class="image-placeholder">
+                    <img
+                      src="https://avatars.githubusercontent.com/u/156230380?v=4"
+                      alt="profile-image"
+                    />
+                  </div>
+                </div>
+                <div class="profile-info">
+                  <h3>Debatra Das</h3>
+                  <p>Full Stack Developer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div id="projects-container">
+          <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="projects-grid">
+            <div class="project-card" data-project="1">
+              <div class="project-image">
+                <img
+                  src="assets/brave_screenshot_todolist-debatra.netlify.app.png"
+                  alt=""
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a
+                      href="https://todolist-debatra.netlify.app/"
+                      class="project-link"
+                      >Live Demo</a
+                    >
+                    <a
+                      href="https://github.com/Debatra7/P2-ToDo-List"
+                      class="project-link"
+                      >GitHub</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>To-do App</h3>
+                <p>
+                  A sleek and intuitive to-do list app with task filtering
+                  functionality.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card" data-project="2">
+              <div class="project-image">
+                <img src="assets/brave_screenshot_localhost.png" alt="" />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="https://my-newss.netlify.app/" class="project-link"
+                      >Live Demo</a
+                    >
+                    <a
+                      href="https://github.com/Debatra7/P3-NEWS-App"
+                      class="project-link"
+                      >GitHub</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>News Aggregator App</h3>
+                <p>
+                  A news aggregator app that pulls in articles from various
+                  sources and displays them in a user-friendly interface.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">News API</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card" data-project="3">
+              <div class="project-image">
+                <img
+                  src="assets/brave_screenshot_topsites7.netlify.app.png"
+                  alt=""
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a
+                      href="https://topsites7.netlify.app/"
+                      class="project-link"
+                      >Live Demo</a
+                    >
+                    <a
+                      href="https://github.com/Debatra7/Top-Sites"
+                      class="project-link"
+                      >GitHub</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>Bookmark+</h3>
+                <p>
+                  A bookmark manager app with a sleek interface and
+                  drag-and-drop, local storage support.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Local Storage</span>
+                  <span class="tech-tag">Sortable.js</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div id="contact-container">
+          <div class="section-header">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Get In Touch</h3>
+              <p>
+                I'm always interested in new opportunities and exciting
+                projects. Let's create something amazing together!
+              </p>
+              <div class="social-links">
+                <a
+                  target="_blank"
+                  href="https://github.com/Debatra7"
+                  class="social-link"
+                  data-platform="github"
+                >
+                  <i class="ri-github-fill"></i>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  target="_blank"
+                  href="https://www.linkedin.com/in/debatra-das"
+                  class="social-link"
+                  data-platform="linkedin"
+                >
+                  <i class="ri-linkedin-fill"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  target="_blank"
+                  href="https://www.instagram.com/debatra_coding"
+                  class="social-link"
+                  data-platform="instagram"
+                >
+                  <i class="ri-instagram-fill"></i>
+                  <span>Instagram</span>
+                </a>
+                <a
+                  target="_blank"
+                  href="https://x.com/DebatraX"
+                  class="social-link"
+                  data-platform="twitter"
+                >
+                  <i class="ri-twitter-x-fill"></i>
+                  <span>X</span>
+                </a>
+                <a
+                  href="mailto:coding.debatra@gmail.com"
+                  class="social-link mail-link"
+                  data-platform="email"
+                  title="Send me an email"
+                >
+                  <i class="ri-mail-line"></i>
+                  <span>coding.debatra@gmail.com (Click to copy)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="gsap.js"></script>
+    <script src="vanta.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
